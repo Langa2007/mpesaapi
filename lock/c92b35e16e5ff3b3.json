@@ -1,0 +1,18 @@
+{
+  "command": "dev",
+  "root": "/home/langa/Projects/mpesaapi/mpesa-go-vue/web",
+  "configFile": null,
+  "mode": "development",
+  "pid": 1406225,
+  "startTime": "linux:1795684924:25943294",
+  "urls": {
+    "local": [
+      "http://localhost:5173/"
+    ],
+    "network": [
+      "http://192.168.1.147:5173/",
+      "http://172.19.0.1:5173/",
+      "http://172.17.0.1:5173/"
+    ]
+  }
+}
